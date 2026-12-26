@@ -1,13 +1,15 @@
-<img src="readme/images/divine-journey-2.png" align="left" width="160px" alt="Divine Journey 2 Logo" />
+<img src="readme/images/dj2-extended.png" align="left" width="160px" alt="DJ2 - Extended Logo" />
 
-# Divine Journey 2
+# DJ2 - Extended
 
-An Expert modpack for Minecraft 1.12.2.
+An extended version of the Expert modpack [Divine Journey 2](https://www.curseforge.com/minecraft/modpacks/divine-journey-2) for Minecraft 1.12.2.
 
-By Atricos and a number of others - see the [Credits](readme/CREDITS.md).
+Divine Journey 2 was made by Atricos and a number of others - see the [Credits](readme/CREDITS.md).
 
 <br>
 <br>
+
+The badges, downloads, and links below belong to the original Divine Journey 2.
 
 <div align="center">
 
@@ -45,6 +47,6 @@ View [Server Info](readme/SERVER_INFO.md) for information on what dimensions to 
 
 A number of Preview Images have been made for the pack, which are visible on [GitHub](readme/PREVIEW_IMAGES.md) or on [CurseForge](https://www.curseforge.com/minecraft/modpacks/divine-journey-2/screenshots). These images may not be entirely accurate to the current status of the pack.
 
-The primary self-promo image:
+The primary self-promo image of the original pack:
 
 ![Preview Image](readme/images/preview-image.jpg)

@@ -1,4 +1,4 @@
-# Divine Journey 2 Server Info
+# DJ2 - Extended Server Info
 
 ## Dimensions & IDs
 

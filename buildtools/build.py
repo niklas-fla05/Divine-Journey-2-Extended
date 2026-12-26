@@ -31,7 +31,7 @@ def parse_args():
     parser = ArgumentParser(prog="build", description=__doc__)
     parser.add_argument("--name", "-N",
                         type=str,
-                        default="Divine Journey 2",
+                        default="DJ2 - Extended",
                         help="the name of the pack being released")
     parser.add_argument("--version", "-V",
                         type=str,
@@ -318,8 +318,7 @@ def getGitTagVersion() -> str:
 def getStandardName(name: str, version: str) -> str:
     """Get the standard name based on the args"""
     name = name.replace(' ', '_')
-    version = version.replace('2.', '.', 1)
-    return f"{name}{version}"
+    return f"{name}_{version}"
 
 
 def getPreReleaseName() -> str:
