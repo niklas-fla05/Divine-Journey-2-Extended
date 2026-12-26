@@ -124,7 +124,7 @@ jobs:
       - name: "Upload to GitHub Releases"
         uses: "softprops/action-gh-release@v2"
         with:
-          name: Divine Journey ${{ inputs.version }}
+          name: DJ2 - Extended ${{ inputs.version }}
           tag_name: ${{ inputs.version }}
           draft: false
           prerelease: ${{ inputs.release-type != 'release' }}
@@ -181,7 +181,7 @@ jobs:
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "-----" >> $GITHUB_STEP_SUMMARY
           echo "```" >> $GITHUB_STEP_SUMMARY
-          echo "**Divine Journey ${{ inputs.version }}** is now available on" >> $GITHUB_STEP_SUMMARY
+          echo "**DJ2 - Extended ${{ inputs.version }}** is now available on" >> $GITHUB_STEP_SUMMARY
           echo "- Github: <https://github.com/${{ github.repository }}/releases/tag/${{ inputs.version }}>" >> $GITHUB_STEP_SUMMARY
           echo "- Curseforge: <https://www.curseforge.com/minecraft/modpacks/divine-journey-2/files/${{ steps.client.outputs.id }}>" >> $GITHUB_STEP_SUMMARY
           echo "```" >> $GITHUB_STEP_SUMMARY

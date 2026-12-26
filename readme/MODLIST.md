@@ -1,4 +1,4 @@
-# Divine Journey 2 Modlist
+# DJ2 - Extended Modlist
 
 Total Mods: 224
 

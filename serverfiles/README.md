@@ -1,4 +1,4 @@
-# Divine Journey 2 Server Info:
+# DJ2 - Extended Server Info:
 
 Written by WaitingIdly, for the pack Divine Journey 2 (DJ2).
 Also visible on GitHub at https://github.com/Divine-Journey-2/Divine-Journey-2/tree/main/serverfiles/README.md.
@@ -58,7 +58,7 @@ The file targeted used should be inside the `bin` folder, and the file name shou
 While there is also a file called `javaw`, this makes the console not print any text,
 which may lead to incorrect assumptions about the state of the server.
 
-Divine Journey 2 is a forge modpack for 1.12.2.
+DJ2 - Extended is a forge modpack for 1.12.2.
 This means it requires specifically Java 1.8 64-bit.
 If you get an error involving `launcher.java.lang.reflect.InvocationTargetException`, you are using the wrong Java version, and need to use Java 1.8.
 If you get an error involving `Could not reserve enough space for object heap`, you are using the wrong Java architecture, and need to use 64-bit.

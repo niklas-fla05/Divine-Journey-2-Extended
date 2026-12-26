@@ -1,6 +1,6 @@
 setIcon(<contenttweaker:corrupted_dragon_token>)
 
-setTitle("Divine Journey 2 challenges")
+setTitle("DJ2 - Extended challenges")
 
 setDescription("Make your friends proud (or jealous) by completing these progression related advancements!")
 
